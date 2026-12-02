@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.misalud"
+    namespace = "com.issac831844.misalud"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.misalud"
+        applicationId = "com.issac831844.misalud"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

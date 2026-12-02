@@ -1,4 +1,4 @@
-package com.example.misalud
+package com.issac831844.misalud
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
